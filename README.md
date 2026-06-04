@@ -1,109 +1,76 @@
 # Hi there, I'm Herin 👋
 
-Welcome to my **100 Days of Code - Python** journey! 
+Welcome to my GitHub! I am a 19-year-old developer passionate about building scalable web applications, automating workflows, and continuously learning new technologies. 
 
-I am a 19-year-old aspiring developer currently diving deep into Python and Web Development. This repository serves as my daily portfolio and progress tracker as I conquer the "100 Days of Code: The Complete Python Pro Bootcamp." 
-
-It chronicles my growth from writing basic scripts to building complex Object-Oriented applications, working with REST APIs, and transitioning into Web Development.
+My journey spans from mastering Python through the "100 Days of Code" challenge to architecting full-stack Next.js/React applications for hackathons.
 
 ---
 
-## 🛠️ Tech Stack & Skills Learned
+## 🛠️ Tech Stack & Tools
 
-*   **Languages:** Python 3, HTML5 (Currently Learning)
-*   **Core Concepts:** Object-Oriented Programming (OOP), Data Structures, List/Dictionary Comprehensions, Error Handling.
-*   **Libraries & GUI:** Turtle, Tkinter, Pandas.
-*   **Web & Networking:** RESTful APIs, Web Scraping, SMTP (Email Automation).
-*   **Tools:** Git, GitHub, PyCharm/VS Code.
-
----
-
-## 🚀 Project Highlights
-
-Over the last 40+ days, I've built dozens of projects. Here are some of my favorites so far:
-
-### 🌐 API & Automation Projects
-*   **[Day 39 & 40] Flight Deal Finder:** An automated flight tracker that searches for cheap flights and sends alerts.
-*   **[Day 38] Workout Tracker:** Uses Natural Language Processing (NLP) and APIs to log my workouts into a Google Sheet.
-*   **[Day 37] Habit Tracker:** A Pixela-based habit tracking graph updated via API post requests.
-*   **[Day 36] Stock News Alert:** Monitors stock prices and sends SMS/Email alerts with relevant news articles when there are significant shifts.
-*   **[Day 33] ISS Location Tracker:** Tracks the International Space Station and emails me when it is visible directly overhead.
-
-### 💻 Desktop GUI Apps (Tkinter & Turtle)
-*   **[Day 34] Quizzler App:** A trivia app with a graphical interface that pulls live questions from the Open Trivia DB API.
-*   **[Day 31] Flash Card App:** A language-learning tool that flips cards and helps memorize vocabulary.
-*   **[Day 28] Pomodoro Timer:** A productivity application to manage work/break intervals.
-*   **[Day 25] U.S. States Game:** A Pandas-powered game to name all 50 states on a blank map.
-
-### 🐍 Classic Python Games
-*   **[Day 20 & 21] Snake Game:** The classic Nokia snake game built entirely with Python's Turtle module.
-*   **[Day 22] Pong:** A fully functional arcade Pong clone with score tracking.
-*   **[Day 23] Turtle Crossing:** A Frogger-style game where the difficulty scales up as you level up.
-*   **[Day 14] Higher or Lower:** A terminal-based game guessing who has more Instagram followers.
-*   **[Day 11] Blackjack:** A complete logic-based card game against a computer dealer.
+* **Frontend:** React 18, TypeScript, Tailwind CSS, Zustand, React Hook Form, HTML5/CSS3
+* **Backend:** Node.js, Express.js, REST APIs, JWT Authentication
+* **Databases:** PostgreSQL, Prisma ORM
+* **Python Ecosystem:** Object-Oriented Programming, Pandas, Turtle, Tkinter, Web Scraping, Automation
+* **Tools & Integrations:** Git, GitHub, Razorpay (Payments), Nodemailer, Node-cron, Vercel, Render
 
 ---
 
-## 📂 Progress Log
+## 🏆 Featured Hackathon Project
+
+### [Subscription Management System](https://subscription-management-frontend.vercel.app)
+> *A comprehensive, full-stack platform for managing product subscriptions, automated invoicing, secure payment processing, and business analytics.*
+
+Built with a **React/TypeScript** frontend and a **Node.js/Express + Prisma** backend, this project handles the end-to-end lifecycle of SaaS and physical product subscriptions. 
+
+**Key Features:**
+* **Role-Based Access Control (RBAC):** Secure routing and tiered access for `admin`, `internal`, and `portal` users.
+* **Subscription Lifecycle & Billing Engine:** End-to-end state management (Draft → Activate → Pause → Cancel) with background cron jobs for automated invoice generation.
+* **Integrated Payments:** Secure payment processing via **Razorpay** integration.
+* **Dynamic Financials:** Automated invoice calculation including customizable taxes and discount engines.
+* **Analytics Dashboard:** Aggregated high-level views featuring Recharts-based telemetry for MRR and churn rates.
+
+---
+
+## 🚀 100 Days of Code: Python Journey
+
+Alongside my web development projects, I've been conquering the **100 Days of Code: The Complete Python Pro Bootcamp**. This repository acts as my daily portfolio, chronicling my growth from basic scripts to complex API integrations and automated applications.
+
+### 🌐 API & Automation Highlights
+* **Flight Deal Finder:** An automated flight tracker that searches for cheap flights and sends alerts.
+* **Workout Tracker:** Uses Natural Language Processing (NLP) and APIs to log my workouts into a Google Sheet.
+* **Stock News Alert:** Monitors stock prices and sends SMS/Email alerts with relevant news articles during significant market shifts.
+* **ISS Location Tracker:** Tracks the International Space Station and emails me when it is visible directly overhead.
+
+### 💻 Desktop GUI & Game Clones
+* **Quizzler App:** A trivia app with a graphical interface pulling live questions from the Open Trivia DB API.
+* **Pomodoro Timer:** A productivity application to manage work/break intervals.
+* **Classic Games:** Built Nokia's classic Snake game, Pong, and a Frogger-style Turtle Crossing game using Python's OOP principles.
 
 <details>
-<summary><b>Click to expand my Day-by-Day Journey (Days 1 - 41)</b></summary>
+<summary><b>📂 Click to expand my Day-by-Day Python Log (Days 1 - 41)</b></summary>
 
-### Phase 1: Python Fundamentals
-*   **Day 1:** Band Name Generator
-*   **Day 2:** Tip Calculator & BMI Calculator
-*   **Day 3:** Treasure Island & Rollercoaster Ride
-*   **Day 4:** Rock Paper Scissors
-*   **Day 5:** Password Generator
-*   **Day 6:** Escaping the Maze (Functions & Karel)
-*   **Day 7:** Hangman
-*   **Day 8:** Caesar Cipher
-*   **Day 9:** Secret Auction
-*   **Day 10:** Calculator
-*   **Day 11:** Blackjack Game
-*   **Day 12:** Number Guessing Game
-*   **Day 13:** Debugging Exercises
-*   **Day 14:** Higher or Lower Game
+**Phase 1: Python Fundamentals**
+* **Day 1-14:** Band Name Generator, Tip Calculator, Password Generator, Escaping the Maze, Hangman, Caesar Cipher, Secret Auction, Blackjack, Higher or Lower.
 
-### Phase 2: Object-Oriented Programming (OOP)
-*   **Day 15:** Coffee Machine
-*   **Day 16:** OOP Coffee Machine
-*   **Day 17:** Quiz Brain & Classes
-*   **Day 18:** Hirst Painting Project (Turtle)
-*   **Day 19:** Turtle Race
-*   **Day 20 & 21:** Snake Game & Inheritance
-*   **Day 22:** Pong Game
-*   **Day 23:** Turtle Crossing Game
+**Phase 2: Object-Oriented Programming (OOP)**
+* **Day 15-23:** OOP Coffee Machine, Quiz Brain, Hirst Painting Project, Snake Game, Pong Game, Turtle Crossing.
 
-### Phase 3: Files, Directories, and GUI
-*   **Day 24:** Mail Merge
-*   **Day 25:** Working with CSVs, Pandas, & U.S. States Game
-*   **Day 26:** List & Dictionary Comprehensions (NATO Alphabet)
-*   **Day 27:** Tkinter, `*args`, `**kwargs`
-*   **Day 28:** Pomodoro GUI Application
-*   **Day 29 & 30:** Password Manager GUI & Exception Handling
-*   **Day 31:** Flash Card App Project
+**Phase 3: Files, Directories, and GUI**
+* **Day 24-31:** Mail Merge, U.S. States Pandas Game, Pomodoro GUI, Password Manager GUI, Flash Card Language App.
 
-### Phase 4: APIs and Automation
-*   **Day 32:** Send Email (smtplib) & Manage Dates
-*   **Day 33:** API Endpoints & ISS Overhead Notifier
-*   **Day 34:** API Practice - Quizzler App
-*   **Day 35:** Daily Quotes Sender / Weather Alerts
-*   **Day 36:** Stock Trading News Alert Project
-*   **Day 37:** Habit Tracking Project (API Post Requests)
-*   **Day 38:** Workout Tracking using Google Sheets
-*   **Day 39 & 40:** Flight Deal Finder
+**Phase 4: APIs and Automation**
+* **Day 32-40:** Automated Emails, ISS Overhead Notifier, Daily Quotes Sender, Weather Alerts, Stock Trading News Alert, Habit Tracking API, Workout Tracking via Google Sheets, Flight Deal Finder.
 
-### Phase 5: Web Foundation (Starting Now!)
-*   **Day 41:** HTML Basics (Heading, Paragraph, Void Elements, TV Series Ranking)
-
+**Phase 5: Web Foundation**
+* **Day 41+:** Transitioning into HTML/CSS basics and Full-Stack Web Development!
 </details>
 
 ---
 
 ## 📫 Connect with me
 
-*   **GitHub:** [@HerinPatel7433](https://github.com/HerinPatel7433)
-*   *Currently looking for opportunities to collaborate on open-source Python and Web Development projects!*
+* **GitHub:** [@HerinPatel7433](https://github.com/HerinPatel7433)
+* *Currently looking for opportunities to collaborate on open-source Python and Web Development projects, and always excited for the next Hackathon!*
 
 > *"Consistency is the key to mastering any skill."*
