@@ -11,3 +11,4 @@ Hi there! 👋My Name is Herin Patel Sanjay Kumar. I'm a 20-year-old developer c
 ![](https://github-readme-stats.shion.dev/api?username=HerinPatel7433&theme=calm_pink&hide_border=false&include_all_commits=true&count_private=true&cache_seconds=43200)<br/>
 ![](https://streak-stats.demolab.com/?user=HerinPatel7433&theme=calm_pink&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=HerinPatel7433&theme=calm_pink&hide_border=false&layout=compact&cache_seconds=43200)
+![](https://streak-stats.demolab.com/?user=HerinPatel7433&theme=calm_pink&hide_border=false&timezone=Asia/Kolkata)
